@@ -33,7 +33,7 @@ nav #theme{order:3;display:grid;place-items:center;margin:0;padding:0;width:44px
 <li><b>March – September 2026</b><br>As a cybersecurity tutor and security intern at Neo Cloud Technologies, I taught networking and security fundamentals and introduced students to Splunk and traffic analysis.</li>
 <li><b>July 2026 – Present</b><br>I tutor learners one-to-one in Linux, networking, web security and log analysis. I ask them to explain what they see and how they would test their conclusions.</li></ul></section>
 <h2 id="work">work.</h2><p class="intro">Four independent lab projects exploring what security logs reveal, how to collect them and when an alert deserves a closer look.</p><main></main>
-<section id="github"><h2>github.</h2><p>Public projects and practice repositories, newest first.</p>
+<section id="github"><h2>github.</h2><p>Public projects, newest first.</p>
 <div id="repos"></div><p id="status" role="status"></p><a href="https://github.com/EjioforG?tab=repositories">Browse all repositories ↗</a></section>
 
 <h2 id="contact">contact.</h2><footer><svg viewBox="0 0 400 250" aria-hidden="true"><rect width="400" height="250" fill="#f5ee84"/><g stroke="#03045e" stroke-width="4" fill="none" transform="rotate(-9 200 125)"><rect x="85" y="54" width="230" height="142" rx="6"/><path d="M85 55L200 144L315 55M85 196L174 125M315 196L226 125"/></g></svg><div>Have a question about an investigation or a junior SOC opening? Reach me on LinkedIn.<p><a href="https://www.linkedin.com/in/ejiofor-god-swill-14b3a628b/">LinkedIn ↗</a><a href="https://github.com/EjioforG">GitHub ↗</a><a href="https://medium.com/@ejioforgodswill78">Medium ↗</a></p></div></footer>
@@ -89,15 +89,12 @@ d.onclose=()=>{if(location.hash.startsWith('#case-'))location.hash='work'};onhas
 const list=document.querySelector('#repos'), statusLine=document.querySelector('#status');
 const account='EjioforG';
 const catalog={
-'Scientific-calculator':['Scientific calculator','Java Swing calculator with trigonometry and expression evaluation.'],
 'T1053.005-Scheduled-Task-Persistence-project':['Scheduled task detection','Windows telemetry, Sigma and Wazuh validation.'],
 'system-build-and-penetration-test':['Segmented network lab','Network architecture, assessment findings and remediation.'],
 'IDS-Automata':['Project Rewire','Python automation for Suricata ICMP alerts.'],
-'100-Days_of_Python':['Python exercises','Games, quizzes and small programming challenges.'],
-'mastering_git':['Git practice','Version control exercises with JavaScript.']
 };
 function eligible(r){
- return r.owner?.login===account && r.private===false && !r.fork && !r.archived && !r.disabled && !r.is_template && !r.topics?.includes('portfolio-hide') && /^[\w.-]+$/.test(r.name) && !['ejioforg','ejioforg.github.io','.github'].includes(r.name.toLowerCase());
+ return r.owner?.login===account && r.private===false && !r.fork && !r.archived && !r.disabled && !r.is_template && !r.topics?.includes('portfolio-hide') && /^[\w.-]+$/.test(r.name) && !['ejioforg','ejioforg.github.io','.github','scientific-calculator','100-days_of_python','mastering_git'].includes(r.name.toLowerCase());
 }
 function show(rows){
  list.replaceChildren();
